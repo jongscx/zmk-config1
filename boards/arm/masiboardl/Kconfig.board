@@ -1,0 +1,7 @@
+config BOARD_MASIBOARDL_LEFT
+    bool "Masiboard_Left left"
+    depends on SOC_NRF52840_QIAA
+
+config BOARD_MASIBOARDL_RIGHT
+    bool "Masiboard_Left right"
+    depends on SOC_NRF52840_QIAA
